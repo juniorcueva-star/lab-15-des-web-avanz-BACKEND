@@ -9,7 +9,7 @@ const products = [
     precio: 2899.9,
     descripcion: 'Laptop de 15.6 pulgadas, Ryzen 7, 16 GB de RAM y SSD de 512 GB',
     category: 'Laptops',
-    imageUrl: photo('1562907550-096d3bf9b25c')
+    imageUrl: photo('1593642702821-c8da6771f0c6')
   },
   {
     nombre: 'Mouse Logitech MX Master 3S',
@@ -86,7 +86,7 @@ const products = [
     precio: 4399,
     descripcion: 'Equipo ligero para diseño y desarrollo, con teclado retroiluminado',
     category: 'Laptops',
-    imageUrl: photo('1615788189819-bee84874da4b')
+    imageUrl: photo('1611078489935-0cb964de46d6')
   }
 ];
 
