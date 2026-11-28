@@ -1,5 +1,6 @@
 const app = require('./app');
 const sequelize = require('./config/database');
+const ensureSchema = require('./database/ensureSchema');
 require('dotenv').config();
 
 const PORT = process.env.PORT || 3001;
@@ -9,7 +10,7 @@ const startServer = async () => {
     await sequelize.authenticate();
     console.log('Conexión a la base de datos establecida');
 
-    await sequelize.sync({ alter: true });
+    await ensureSchema();
     console.log('Modelos sincronizados');
 
     app.listen(PORT, () => {
