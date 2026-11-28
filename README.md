@@ -33,6 +33,7 @@ API REST con Node.js, Express, Sequelize y MySQL. Incluye autenticación con JWT
 
 | Método | Ruta | Acceso |
 |--------|------|--------|
+| GET | `/api/health` | Público (estado de la API) |
 | POST | `/api/auth/register` | Público (crea un usuario CUSTOMER) |
 | POST | `/api/auth/login` | Público |
 | GET | `/api/auth/me` | Autenticado |

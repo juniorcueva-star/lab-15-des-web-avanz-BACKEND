@@ -1,6 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const { corsOptions } = require('./config/cors');
+const healthRouter = require('./routes/health');
 const authRouter = require('./routes/auth');
 const categoriesRouter = require('./routes/categories');
 const productsRouter = require('./routes/products');
@@ -16,6 +17,7 @@ app.use(cors(corsOptions));
 app.use(express.json({ limit: '100kb' }));
 
 // Rutas
+app.use('/api/health', healthRouter);
 app.use('/api/auth', authRouter);
 app.use('/api/categories', categoriesRouter);
 app.use('/api/products', productsRouter);
